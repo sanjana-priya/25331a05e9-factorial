@@ -1,1 +1,14 @@
-# 25331a05e9-factorial
+
+#include <stdio.h>
+
+int main() {
+    int n,i=1,fact=1;
+    printf("enter the number");
+    scanf("%d",&n);
+    while(i<=n){
+        fact=fact*i;
+        i++;
+    }
+printf("%d",fact);
+    return 0;
+}
